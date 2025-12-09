@@ -1,0 +1,13 @@
+# venv
+Лесь/
+Les/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# data outputs (можеш прибрати, якщо хочеш комітити JSON)
+# data/*.json
